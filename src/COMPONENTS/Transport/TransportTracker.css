@@ -1,0 +1,297 @@
+.transport-tracker {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.tracker-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tracker-header h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.tracker-header p {
+  color: #666;
+}
+
+.transport-selection {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.transport-selection h3 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.transport-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.transport-option {
+  padding: 1.5rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s;
+  background: white;
+}
+
+.transport-option:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.transport-option.selected {
+  background: #f0f7ff;
+  border-width: 3px;
+}
+
+.transport-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.transport-name {
+  display: block;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.carbon-info {
+  display: block;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.distance-input {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.distance-input h3 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.input-wrapper {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.distance-field {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.distance-field:focus {
+  outline: none;
+  border-color: #2196F3;
+}
+
+.map-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: opacity 0.3s;
+}
+
+.map-btn:hover {
+  opacity: 0.9;
+}
+
+.add-journey-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.add-journey-btn:hover {
+  opacity: 0.9;
+}
+
+.map-placeholder {
+  background: #f0f7ff;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 2rem;
+  border: 2px dashed #2196F3;
+}
+
+.journey-summary {
+  margin-bottom: 2rem;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.summary-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.summary-card h4 {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.summary-value {
+  color: #333;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.carbon-card {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+  color: white;
+}
+
+.carbon-card h4 {
+  color: white;
+}
+
+.carbon-card .summary-value {
+  color: white;
+}
+
+.journey-history {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.journey-history h3 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.no-journeys {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+}
+
+.journey-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.journey-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.journey-icon {
+  font-size: 1.5rem;
+}
+
+.journey-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.journey-mode {
+  font-weight: 500;
+  color: #333;
+}
+
+.journey-time {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.journey-distance {
+  color: #666;
+  font-weight: 500;
+}
+
+.journey-carbon {
+  color: #FF6B6B;
+  font-weight: bold;
+  min-width: 100px;
+  text-align: right;
+}
+
+.transport-tips {
+  background: #E8F5E9;
+  padding: 2rem;
+  border-radius: 15px;
+}
+
+.transport-tips h3 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.tip-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.tip-emoji {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.tip-card p {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}

@@ -1,0 +1,315 @@
+/* Leaderboard.css */
+
+/* --- General Styles --- */
+.leaderboard {
+    padding: 15px;
+    background-color: #f4f7f6; /* Light, eco-friendly background */
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* --- Header --- */
+.leaderboard-header {
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.header-icon {
+    color: #28a745; /* EcoPulse Green */
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.leaderboard-header h2 {
+    margin: 0;
+    color: #28a745;
+    font-size: 1.5rem;
+}
+
+.leaderboard-header p {
+    margin: 5px 0 0 0;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* --- Time Filter Buttons --- */
+.time-selector {
+    display: flex;
+    justify-content: space-around;
+    padding: 5px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.time-btn {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    background-color: transparent;
+    color: #495057;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.time-btn:hover:not(.active) {
+    background-color: #dee2e6;
+}
+
+.time-btn.active {
+    background-color: #28a745; /* Active Green */
+    color: white;
+    box-shadow: 0 2px 5px rgba(40, 167, 69, 0.4);
+}
+
+/* --- Top Three (Podium) --- */
+.top-three {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Align to the bottom for the podium effect */
+    gap: 10px;
+    margin-bottom: 25px;
+    height: 180px; /* Fixed height for visual consistency */
+}
+
+.podium-spot {
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    width: 30%;
+    min-width: 90px;
+    position: relative;
+    border: 1px solid #e0e0e0;
+}
+
+.podium-spot h3 {
+    margin: 5px 0 3px 0;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.podium-badge {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.podium-points, .podium-carbon {
+    font-size: 0.8rem;
+    margin: 1px 0;
+    font-weight: 500;
+}
+
+/* Podium Height and Color */
+.rank-1 {
+    height: 100%; /* Gold */
+    background-color: #fff9e6;
+    border-bottom: 4px solid #ffc107;
+}
+
+.rank-2 {
+    height: 80%; /* Silver */
+    background-color: #f7f7f7;
+    border-bottom: 4px solid #adb5bd;
+}
+
+.rank-3 {
+    height: 60%; /* Bronze */
+    background-color: #f0f0f0;
+    border-bottom: 4px solid #8b572a;
+}
+
+/* --- Leaderboard List (Table) --- */
+.leaderboard-list {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.list-header, .list-item {
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 1.2fr 1.5fr 1.5fr;
+    padding: 12px 15px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.list-header {
+    font-weight: bold;
+    background-color: #e9ecef;
+    color: #495057;
+    border-bottom: 2px solid #ced4da;
+}
+
+.list-item {
+    align-items: center;
+    transition: background-color 0.1s;
+}
+
+.list-item:hover {
+    background-color: #f8f9fa;
+}
+
+.list-item.current-user {
+    background-color: #e6f7ff; /* Highlight for "You" */
+    border-left: 5px solid #007bff;
+    font-weight: bold;
+}
+
+.rank-number {
+    font-weight: bold;
+}
+
+.user-streak {
+    display: flex;
+    align-items: center;
+    color: #ff4500; /* Fire Red for Streak */
+}
+
+.streak-icon {
+    margin-right: 4px;
+    font-size: 0.8rem;
+}
+
+.user-carbon {
+    color: #007bff; /* Blue for Carbon tracking */
+}
+
+/* --- Achievements Section --- */
+.achievements-section {
+    margin-top: 30px;
+}
+
+.achievements-section h3, .rewards-section h3 {
+    color: #28a745;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 5px;
+    font-size: 1.2rem;
+}
+
+.achievements-grid, .rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.achievement-card {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-3px);
+}
+
+.achievement-card.completed {
+    border: 2px solid #28a745;
+    background-color: #eafbea;
+}
+
+.achievement-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin: 5px auto 10px;
+}
+
+.achievement-card h4 {
+    margin: 5px 0 2px 0;
+    font-size: 1rem;
+}
+
+.achievement-card p {
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+
+.progress-bar {
+    background-color: #e9ecef;
+    height: 6px;
+    border-radius: 3px;
+    margin: 5px 0 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #007bff;
+    transition: width 0.5s ease;
+}
+
+.achievement-card.completed .progress-fill {
+    background-color: #28a745;
+}
+
+.progress-text {
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: #495057;
+}
+
+/* --- Rewards & Titles Section (Similar Styling) --- */
+.rewards-section {
+    margin-top: 30px;
+    padding-bottom: 70px; /* Space for the fixed nav bar */
+}
+
+.reward-card {
+    /* Inherit styling from achievement-card, adjust border/color for prominence */
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.reward-icon {
+    font-size: 2.5rem;
+    margin: 5px auto 10px;
+}
+
+.reward-icon.gold { color: #ffc107; }
+.reward-icon.silver { color: #adb5bd; }
+.reward-icon.bronze { color: #8b572a; }
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    .list-header, .list-item {
+        /* Adjust grid columns for smaller screens */
+        grid-template-columns: 0.7fr 2fr 1.2fr 1.2fr 1.2fr;
+        padding: 10px 8px;
+        font-size: 0.75rem;
+    }
+    
+    .podium-spot h3 {
+        font-size: 0.8rem;
+    }
+    
+    .podium-badge {
+        font-size: 1.5rem;
+    }
+
+    .achievements-grid, .rewards-grid {
+        /* Allow smaller columns on very small screens */
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+}

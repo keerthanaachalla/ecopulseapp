@@ -1,0 +1,69 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: ecopulse_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password123
+      MONGO_INITDB_DATABASE: ecopulse
+    volumes:
+      - mongodb_data:/data/db
+      - ./mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+    networks:
+      - ecopulse_network
+
+  backend:
+    build: ./backend
+    container_name: ecopulse_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      MONGO_URI: mongodb://admin:password123@mongodb:27017/ecopulse?authSource=admin
+      SECRET_KEY: your-super-secret-key-change-in-production
+      MAP_API_KEY: your-google-maps-api-key
+      SHOPIFY_API_KEY: your-shopify-api-key
+      SHOPIFY_SECRET: your-shopify-secret
+      BACKEND_URL: http://localhost:5000
+    volumes:
+      - ./backend:/app
+      - ./models:/app/models
+    depends_on:
+      - mongodb
+    networks:
+      - ecopulse_network
+    command: >
+      sh -c "
+        python train_model.py &&
+        python seed_data.py &&
+        python app.py
+      "
+
+  frontend:
+    build: ./frontend
+    container_name: ecopulse_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      REACT_APP_BACKEND_URL: http://localhost:5000
+      REACT_APP_MAP_API_KEY: your-google-maps-api-key
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - ecopulse_network
+
+volumes:
+  mongodb_data:
+
+networks:
+  ecopulse_network:
+    driver: bridge

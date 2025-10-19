@@ -1,0 +1,41 @@
+{
+  "short_name": "EcoPulse",
+  "name": "EcoPulse - Carbon Footprint Tracker & Gamification Platform",
+  "description": "Track your carbon footprint, earn EcoPoints, and make a positive impact on our planet through gamification and AI-powered insights.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#2D5016",
+  "background_color": "#C1E3D3",
+  "categories": ["environment", "lifestyle", "productivity", "education"],
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}

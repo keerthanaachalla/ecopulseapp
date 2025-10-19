@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e8f5e9;
+  padding: 12px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.leaf-icon {
+  color: #1b5e20;
+  margin-right: 8px;
+  font-size: 30px;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #388e3c;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #1b5e20;
+}
+
+.user-points {
+  background: #4caf50;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
